@@ -52,7 +52,7 @@ Want to meet me properly?”`
       })
     }, 2000)
 
-    const typingDelay = (10000 - 2000) / fullSpeech.length
+    const typingDelay = (20000 - 2000) / fullSpeech.length
     let currentIndex = 0
     const typingInterval = setInterval(() => {
       if (currentIndex <= fullSpeech.length) {
